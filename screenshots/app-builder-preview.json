@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Queen Disco",
+      "hasCanvas": false,
+      "bodyTextLen": 357,
+      "bodyTextHash": "8ce240906fa83b58e7dbdf74ff7f1b856e60568cc5da31e4ddd65ce4cecf0e55",
+      "bodyTextPrefix": "QUEEN Vendido por Queen NOCHE DE SÁBADO Queen Disco Sábado 13 di",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Queen Disco",
+      "hasCanvas": false,
+      "bodyTextLen": 357,
+      "bodyTextHash": "8ce240906fa83b58e7dbdf74ff7f1b856e60568cc5da31e4ddd65ce4cecf0e55",
+      "bodyTextPrefix": "QUEEN Vendido por Queen NOCHE DE SÁBADO Queen Disco Sábado 13 di",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [
+    "BRAND NOTE: no custom public/og.jpg — the platform will serve the og.grok.me placeholder. Custom cards are the default for games of every kind (DOM board/word games included), whimsical apps, creative tools, and brand-forward pages — only plain utilities (converters, CRUD trackers, admin dashboards) keep the placeholder. If this app is not a plain utility, finish the brand-asset pass per /workspace/.grok/skills/og/SKILL.md."
+  ],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
